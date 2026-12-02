@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Firebase credentials
+firebase_key.json
+serviceAccount*.json
+firebase-adminsdk*.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local database
+user.db
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
